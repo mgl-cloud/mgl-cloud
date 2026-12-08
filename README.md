@@ -20,7 +20,7 @@
   </a>
   <span>&nbsp;</span>
   <a href="">
-    <img alt="Twitter Follow" src="">
+    
   </a>
 </h5>
 
